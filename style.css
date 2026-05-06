@@ -1,0 +1,39 @@
+.header {
+    text-align: center;
+}
+
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #111;
+    color: white;
+}
+
+h1 {
+    margin-top: 30px;
+}
+
+.box {
+    margin-top: 40px;
+}
+
+button {
+    padding: 15px 25px;
+    margin: 10px;
+    font-size: 16px;
+    background: blue;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+/* Display TV */
+.display {
+    background: black;
+}
+
+#displayNomor {
+    font-size: 150px;
+    color: lime;
+    margin-top: 200px;
+}

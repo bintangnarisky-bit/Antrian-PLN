@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Print Antrian</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+        }
+
+        .struk {
+            width: 200px;
+            margin: auto;
+        }
+
+        h2 {
+            margin-bottom: 5px;
+        }
+
+        .nomor {
+            font-size: 40px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body onload="printStruk()">
+
+<div class="struk">
+    <h3>PLN ULP Wonogiri</h3>
+    <h2>ANTRIAN</h2>
+    <hr>
+    <p>Nomor:</p>
+    <div class="nomor" id="nomor"></div>
+    <hr>
+    <p>Terima Kasih</p>
+</div>
+
+<script>
+function printStruk() {
+    let nomor = localStorage.getItem("nomor") || "0";
+    let formatNomor = "A" + nomor.toString().padStart(3, '0');
+
+    document.getElementById("nomor").innerText = formatNomor;
+
+    // Delay sebelum print (biar QR & teks muncul dulu)
+    setTimeout(() => {
+        window.print();
+    }, 300);
+
+    // Delay balik ke halaman utama
+    setTimeout(() => {
+        window.location.href = "index.html";
+    }, 1000);
+}
+</script>
+
+</body>
+</html>
